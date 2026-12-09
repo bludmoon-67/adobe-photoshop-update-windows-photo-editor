@@ -1,0 +1,1 @@
+# adobe-photoshop-update-windows-photo-editor
